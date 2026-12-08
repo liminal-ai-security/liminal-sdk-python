@@ -49,14 +49,14 @@ wheels = [
 
 [[package]]
 name = "blacken-docs"
-version = "1.20.0"
+version = "1.21.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "black" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/20/bc/c8fbeb90232c3afe0b369de4014c50925a5b3e6fcba5a784d96377da3d09/blacken_docs-1.20.0.tar.gz", hash = "sha256:2d5b6caf6e7da5694b1eba97f9132c1ab9f14f221c82205ec473a6e74fbb2c6d", size = 14988, upload-time = "2025-09-08T15:33:18.47Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ab/78/03c24a410d92ed1d7be31a4192d365c7e01dc8f4d042c0b02df45b0e132d/blacken_docs-1.21.0.tar.gz", hash = "sha256:f4b51322e081fc421dc23b5d0d690c34bc7a3fd2f0904377322167b4a9a85df4", size = 9136, upload-time = "2026-11-28T22:38:37.441Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5c/e7/63af39c07bbb019feb1e4f89638410ec08101b59f094c51eb6bd5667b9e9/blacken_docs-1.20.0-py3-none-any.whl", hash = "sha256:a0d842811ee07802dec920d3cf831e21f6eb017712748b488489aa3688770f1e", size = 8324, upload-time = "2025-09-08T15:33:17.135Z" },
+    { url = "https://files.pythonhosted.org/packages/3b/a4/1a62a514e4727a787e9bdb5ba53ca34af27edecaf6c49852ef5d0296dbe3/blacken_docs-1.21.0-py3-none-any.whl", hash = "sha256:701613e751b737c136654c7ba6d1078903ba3c111f281a06f86c7e7f71c368cf", size = 9249, upload-time = "2026-11-28T22:38:36.363Z" },
 ]
 
 [[package]]
@@ -507,7 +507,7 @@ test = [
 [package.metadata]
 requires-dist = [
     { name = "anyio", specifier = ">=4.4.0" },
-    { name = "blacken-docs", marker = "extra == 'lint'", specifier = "==1.20.0" },
+    { name = "blacken-docs", marker = "extra == 'lint'", specifier = "==1.21.0" },
     { name = "codespell", marker = "extra == 'lint'", specifier = "==2.4.3" },
     { name = "cryptography", specifier = "==50.0.2" },
     { name = "darglint", marker = "extra == 'lint'", specifier = "==1.8.1" },
