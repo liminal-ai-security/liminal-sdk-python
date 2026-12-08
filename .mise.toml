@@ -1,5 +1,5 @@
 [tools]
-act = { version="0.2.98" }
+act = { version="0.2.99" }
 python = { version="3.14.8" }
 
 [env]
