@@ -21,7 +21,7 @@ dependencies = [
     "cryptography==50.0.2",
     "httpx==0.28.1",
     "mashumaro==3.23",
-    "msal==1.39.0",
+    "msal==1.40.0",
     "requests>=2.32.2",
 ]
 description = "The Liminal SDK for Python"
